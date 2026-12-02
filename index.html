@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Digital CV - Firzy Maghfira Asha, mahasiswa Teknologi Informasi Universitas Teuku Umar">
+  <title>Firzy Maghfira Asha | My Digital CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Garis progres scroll di paling atas (diatur oleh script.js) -->
+  <div id="progress"></div>
+
+  <!-- ==================== HEADER / NAVIGASI ==================== -->
+  <!-- href="#id" akan membawa halaman ke <section id="..."> yang sama -->
+  <header class="navbar">
+    <div class="container">
+      <a href="#home" class="logo">Firzy<span>.</span></a>
+
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience &amp; Achievement</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-label="Ganti mode gelap/terang">🌙</button>
+        <button id="menu-btn" class="icon-btn" type="button" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== 1. HOME ==================== -->
+    <section id="home">
+      <div class="container hero">
+        <div>
+          <p class="hello">Halo, saya</p>
+          <h1>Firzy Maghfira Asha</h1>
+          <p class="role"><span id="typing"></span></p>
+          <p class="lead">Mahasiswa Teknologi Informasi yang membangun aplikasi Android, antarmuka, dan basis data untuk membantu usaha kecil bekerja lebih rapi.</p>
+          <div class="btn-row">
+            <a href="#portfolio" class="btn">Lihat portfolio</a>
+            <a href="#contact" class="btn btn-outline">Hubungi saya</a>
+          </div>
+        </div>
+
+        <!-- Foto: simpan file di images/foto-profil.jpg. Jika belum ada, tampil inisial "FM" -->
+        <div class="phone" data-initial="FM">
+          <img src="images/foto-profil.jpeg" alt="Foto Firzy Maghfira Asha" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME ==================== -->
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="two-col">
+          <div>
+            <p>Saya Firzy Maghfira Asha, mahasiswa S1 Teknologi Informasi Universitas Teuku Umar angkatan 2023, berasal dari Tapaktuan, Aceh Selatan.</p>
+            <p>Saya tertarik pada pengembangan aplikasi Android, desain UI/UX, dan pengelolaan basis data. Proyek utama saya saat ini adalah Saku Niaga, aplikasi pengelolaan usaha UMKM yang menjadi bahan Tugas Akhir.</p>
+            <p>Saya bekerja secara terstruktur, teliti pada detail, dan terbiasa mendokumentasikan setiap tahap pengembangan.</p>
+
+            <h3>Minat profesional</h3>
+            <div>
+              <span class="chip">Android Development</span>
+              <span class="chip">UI/UX Design</span>
+              <span class="chip">Database Management</span>
+              <span class="chip">Point of Sale</span>
+              <span class="chip">Digitalisasi UMKM</span>
+              <span class="chip">Information Systems</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <dl class="info">
+              <dt>Nama</dt><dd>Firzy Maghfira Asha</dd>
+              <dt>Bidang</dt><dd>Teknologi Informasi</dd>
+              <dt>Kampus</dt><dd>Universitas Teuku Umar</dd>
+              <dt>Kota asal</dt><dd>Tapaktuan, Aceh Selatan</dd>
+              <dt>Domisili</dt><dd>Meurebo, Aceh Barat</dd>
+              <dt>Email</dt><dd>firzymaghfira@gmail.com</dd>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Angka yang naik otomatis. Ubah angka tujuan lewat atribut data-target -->
+        <div class="stats">
+          <div class="card"><b data-target="4">0</b><span>Jenjang pendidikan</span></div>
+          <div class="card"><b data-target="1">0</b><span>Proyek Tugas Akhir</span></div>
+          <div class="card"><b data-target="1">0</b><span>KKN Internasional</span></div>
+          <div class="card"><b data-target="5">0</b><span>Bidang keahlian</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EDUCATION ==================== -->
+    <section id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="card">
+            <span class="date">2023 - sekarang</span>
+            <h3>Universitas Teuku Umar</h3>
+            <p>S1 Teknologi Informasi (sedang berjalan). Mendalami rekayasa perangkat lunak, pengembangan aplikasi mobile, basis data, serta analisis dan perancangan sistem.</p>
+          </div>
+          <div class="card">
+            <span class="date">Sekolah Menengah Atas</span>
+            <h3>SMAN 1 Samadua</h3>
+          </div>
+          <div class="card">
+            <span class="date">Sekolah Menengah Pertama</span>
+            <h3>SMPN 2 Samadua</h3>
+          </div>
+          <div class="card">
+            <span class="date">Sekolah Dasar</span>
+            <h3>SDN 3 Samadua</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS ==================== -->
+    <!-- Setiap .skill punya data-cat (kategori) dan data-level (0-100). Ubah angkanya sesuai kemampuan Anda -->
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+
+        <div class="tabs">
+          <button class="tab active" data-cat="all" type="button">Semua</button>
+          <button class="tab" data-cat="mobile" type="button">Mobile</button>
+          <button class="tab" data-cat="database" type="button">Database</button>
+          <button class="tab" data-cat="arsitektur" type="button">Arsitektur</button>
+          <button class="tab" data-cat="uiux" type="button">UI/UX</button>
+          <button class="tab" data-cat="analisis" type="button">Analisis Sistem</button>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill" data-cat="mobile" data-level="80"><p><span>Kotlin</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="mobile" data-level="85"><p><span>XML Layout</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="mobile" data-level="85"><p><span>Android Studio</span><b></b></p><div class="bar"><i></i></div></div>
+
+          <div class="skill" data-cat="database" data-level="80"><p><span>SQLite</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="database" data-level="80"><p><span>Room Database</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="database" data-level="75"><p><span>SQL dan CRUD</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="database" data-level="85"><p><span>Perancangan Skema Database</span><b></b></p><div class="bar"><i></i></div></div>
+
+          <div class="skill" data-cat="arsitektur" data-level="80"><p><span>MVVM</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="arsitektur" data-level="80"><p><span>DAO dan Repository</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="arsitektur" data-level="75"><p><span>Offline-First</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="arsitektur" data-level="80"><p><span>SDLC (Waterfall)</span><b></b></p><div class="bar"><i></i></div></div>
+
+          <div class="skill" data-cat="uiux" data-level="85"><p><span>Figma</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="uiux" data-level="85"><p><span>Wireframing</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="uiux" data-level="80"><p><span>Prototyping</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="uiux" data-level="75"><p><span>Material Design 3</span><b></b></p><div class="bar"><i></i></div></div>
+
+          <div class="skill" data-cat="analisis" data-level="80"><p><span>Analisis Kebutuhan</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="analisis" data-level="85"><p><span>ERD</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="analisis" data-level="75"><p><span>UML dan DFD</span><b></b></p><div class="bar"><i></i></div></div>
+          <div class="skill" data-cat="analisis" data-level="75"><p><span>Pengujian Fungsional</span><b></b></p><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EXPERIENCE & ACHIEVEMENT ==================== -->
+    <section id="experience">
+      <div class="container">
+        <h2>Experience &amp; Achievement</h2>
+        <div class="two-col">
+          <div>
+            <h3>Pengalaman</h3>
+            <div class="timeline">
+              <div class="card">
+                <span class="date">Proyek Tugas Akhir</span>
+                <h3>Pengembang Aplikasi Saku Niaga</h3>
+                <p>Mengembangkan aplikasi Android dengan Kotlin, XML, dan arsitektur MVVM, termasuk autentikasi, modul Dompet, dan modul produk.</p>
+              </div>
+              <div class="card">
+                <span class="date">Perancangan</span>
+                <h3>Perancang UI/UX</h3>
+                <p>Menyusun rancangan halaman dan prototipe interaksi di Figma dengan Material Design 3.</p>
+              </div>
+              <div class="card">
+                <span class="date">Pengembangan</span>
+                <h3>Perancang Database</h3>
+                <p>Merancang struktur tabel, relasi, dan ERD, lalu mengimplementasikannya dengan SQLite dan Room (DAO, Repository).</p>
+              </div>
+              <div class="card">
+                <span class="date">Penelitian</span>
+                <h3>Penyusun Dokumentasi Teknis</h3>
+                <p>Menulis laporan ilmiah Tugas Akhir dan dokumentasi pengembangan sistem.</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3>Achievement</h3>
+            <div class="achieve">
+              <div class="card">
+                <span class="big">🌏</span>
+                <h3>International Service Learning 2025</h3>
+                <p>Mengikuti program KKN Internasional sebagai bagian dari kegiatan kemahasiswaan.</p>
+              </div>
+              <div class="card">
+                <span class="big">📘</span>
+                <h3>Tugas Akhir: Rancang Bangun Aplikasi POS</h3>
+                <p>Menyelesaikan rancangan dan implementasi Saku Niaga beserta laporan ilmiahnya.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. PORTFOLIO ==================== -->
+    <!-- Klik "Lihat detail" membuka jendela pop-up. Isinya diambil dari data-desc dan data-tech -->
+    <section id="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+
+        <div class="tabs" id="filter-bar">
+          <button class="tab active" data-cat="all" type="button">Semua</button>
+          <button class="tab" data-cat="mobile" type="button">Aplikasi</button>
+          <button class="tab" data-cat="desain" type="button">Desain</button>
+          <button class="tab" data-cat="database" type="button">Database</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project card" data-cat="mobile"
+            data-desc="Aplikasi Android untuk membantu operasional usaha kecil seperti kios kelontong, warung, toko kopi, dan toko kue. Tidak hanya kasir: aplikasi ini menyatukan produk, transaksi, stok, keuangan, utang, karyawan, dan informasi usaha. Menggunakan konsep Offline First dengan data lokal."
+            data-tech="Kotlin,XML,Room,MVVM,Android Studio">
+            <div class="thumb">📱</div>
+            <h3>Saku Niaga</h3>
+            <p>Aplikasi pengelolaan usaha UMKM berbasis Android.</p>
+            <button class="btn btn-small" type="button">Lihat detail</button>
+          </article>
+
+          <article class="project card" data-cat="desain"
+            data-desc="Rancangan antarmuka dan prototipe interaksi aplikasi Saku Niaga yang dibuat di Figma, dengan komponen dan warna yang konsisten mengikuti Material Design 3."
+            data-tech="Figma,Wireframing,Prototyping,Material Design 3">
+            <div class="thumb">🎨</div>
+            <h3>UI/UX Saku Niaga</h3>
+            <p>Wireframe dan prototipe antarmuka aplikasi.</p>
+            <button class="btn btn-small" type="button">Lihat detail</button>
+          </article>
+
+          <article class="project card" data-cat="database"
+            data-desc="Perancangan struktur basis data dan hubungan antartabel Saku Niaga, termasuk pemisahan data setiap usaha lewat Dompet, pengelolaan produk, riwayat perubahan, dan pergerakan stok."
+            data-tech="SQLite,Room,DAO,Repository,ERD">
+            <div class="thumb">🗄️</div>
+            <h3>Database Saku Niaga</h3>
+            <p>Skema database lokal dengan Room dan SQLite.</p>
+            <button class="btn btn-small" type="button">Lihat detail</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT ME ==================== -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <div class="two-col">
+          <div class="contact-list">
+            <div class="card">
+              <h3>Email</h3>
+              <p>firzymaghfira@gmail.com</p>
+              <button id="copy-email" class="btn btn-small btn-outline" type="button">Salin email</button>
+            </div>
+            <div class="card">
+              <h3>Telepon</h3>
+              <p><a href="tel:+6281260874395">081260874395</a></p>
+            </div>
+            <div class="card">
+              <h3>Alamat</h3>
+              <p>Ds. Langung, Kec. Meurebo, Aceh Barat</p>
+            </div>
+            <div class="card">
+              <h3>Media sosial</h3>
+              <p class="social">
+                <a href="https://github.com/firzymaghfiraasha" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/firzy-maghfira-asha-15ab7b405/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://www.instagram.com/firzymaghfira/" target="_blank" rel="noopener">Instagram</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Form ini tidak memakai server: setelah valid, aplikasi email Anda terbuka dengan pesan yang sudah terisi -->
+          <form id="contact-form" class="card" novalidate>
+            <h3>Kirim pesan</h3>
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama Anda">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda"></textarea>
+            <p id="form-msg" class="form-msg" role="alert"></p>
+            <button type="submit" class="btn">Kirim pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Firzy Maghfira Asha. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+  </footer>
+
+  <!-- Jendela pop-up detail proyek -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box card">
+      <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Tutup">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <div id="modal-tech"></div>
+      <a class="btn btn-small" href="https://github.com/firzymaghfiraasha" target="_blank" rel="noopener">Lihat GitHub</a>
+    </div>
+  </div>
+
+  <button id="to-top" class="icon-btn" type="button" aria-label="Kembali ke atas">↑</button>
+  <div id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
