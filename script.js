@@ -22,13 +22,14 @@ navMenu.querySelectorAll('a').forEach(link =>
 /* ---------- 2. MODE GELAP / TERANG ---------- */
 const themeBtn = document.querySelector('#theme-btn');
 function setTheme(mode) {
-  document.documentElement.dataset.theme = mode;
+  document.documentElement.dataset.theme = mode;          // mengubah atribut data-theme di <html>
   themeBtn.textContent = mode === 'dark' ? '☀️' : '🌙';
-  try { localStorage.setItem('theme', mode); } catch (e) {}
+  localStorage.setItem('theme', mode);                    // pilihan diingat saat halaman dibuka lagi
 }
-let savedTheme = 'light';
-try { savedTheme = localStorage.getItem('theme') || 'light'; } catch (e) {}
-setTheme(savedTheme);
+setTheme(localStorage.getItem('theme') || 'light');
+themeBtn.addEventListener('click', () =>
+  setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark')
+);
 
 /* ---------- 3. EFEK MENGETIK DI HOME ---------- */
 const roles = ['Mahasiswa Teknologi Informasi', 'Pengembang Aplikasi Android', 'Perancang UI/UX'];  // ubah teks di sini
